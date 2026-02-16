@@ -1,0 +1,54 @@
+Prscrbr_Geo_Lvl,Prscrbr_Geo_Cd,Prscrbr_Geo_Desc,Brnd_Name,Gnrc_Name,Tot_Prscrbrs,Tot_Clms,Tot_30day_Fills,Tot_Drug_Cst,Tot_Benes,GE65_Sprsn_Flag,GE65_Tot_Clms,GE65_Tot_30day_Fills,GE65_Tot_Drug_Cst,GE65_Bene_Sprsn_Flag,GE65_Tot_Benes,LIS_Bene_Cst_Shr,NonLIS_Bene_Cst_Shr,Opioid_Drug_Flag,Opioid_LA_Drug_Flag,Antbtc_Drug_Flag,Antpsyct_Drug_Flag
+National,"",National,Ozempic,Semaglutide,13608,60478,81775.1,56808669.95,25803,"",40490,56160.7,38956932.85,"",17711,89517.97,2954001.85,N,N,N,N
+State,01,Alabama,Ozempic,Semaglutide,394,2295,3018.7,2127616.75,904,"",1324,1744.2,1221785.95,"",535,4289.06,112011.62,N,N,N,N
+State,02,Alaska,Ozempic,Semaglutide,15,40,67.6,49220.04,20,"",25,41.7,31484,#,"",40.11,4507.95,N,N,N,N
+State,04,Arizona,Ozempic,Semaglutide,135,412,599.7,438794.47,208,"",341,490.5,361924.04,"",169,807.88,29302.53,N,N,N,N
+State,05,Arkansas,Ozempic,Semaglutide,108,350,425.2,298586.83,159,"",178,224.3,156395.56,"",85,583.45,16041.68,N,N,N,N
+State,06,California,Ozempic,Semaglutide,937,5207,6680.4,4643543.07,2084,"",4030,5228.2,3630514.2,"",1620,5939.19,180220.14,N,N,N,N
+State,08,Colorado,Ozempic,Semaglutide,56,189,253.5,182567.27,82,"",134,184,133397.31,"",56,196.9,11558.92,N,N,N,N
+State,09,Connecticut,Ozempic,Semaglutide,180,1018,1393.9,987989.49,384,"",670,958.7,683267.56,"",269,1014.53,32261.18,N,N,N,N
+State,10,Delaware,Ozempic,Semaglutide,77,396,644.7,454474.22,173,"",309,534.3,377514.26,"",139,804.83,23983.36,N,N,N,N
+State,11,"District of Columbia",Ozempic,Semaglutide,22,44,57.3,39632.82,27,"",24,34.7,24694.32,#,"",22.2,2661.38,N,N,N,N
+State,12,Florida,Ozempic,Semaglutide,913,4021,5678.4,3941918.45,1885,"",2909,4111.2,2841492.18,"",1384,9312.3,273548,N,N,N,N
+State,13,Georgia,Ozempic,Semaglutide,448,1438,1932.1,1334516.44,693,"",898,1208.8,844452.2,"",442,2738.07,65275.3,N,N,N,N
+State,15,Hawaii,Ozempic,Semaglutide,68,260,392.9,269440.29,106,"",220,339.4,232471.26,"",86,119.45,10841.52,N,N,N,N
+State,16,Idaho,Ozempic,Semaglutide,57,180,229.5,157293.54,84,"",130,166,112600.26,"",61,192.9,14864.45,N,N,N,N
+State,17,Illinois,Ozempic,Semaglutide,429,1844,2502.3,1732595.14,768,"",1273,1768.5,1215916.1,"",541,3373.21,116713.37,N,N,N,N
+State,18,Indiana,Ozempic,Semaglutide,401,1714,2287.7,1614054.65,734,"",874,1218.4,854208.44,"",411,2604.65,66294.63,N,N,N,N
+State,19,Iowa,Ozempic,Semaglutide,119,330,419.7,297482.23,154,"",233,295.9,209397.75,"",109,163.2,33244.86,N,N,N,N
+State,20,Kansas,Ozempic,Semaglutide,183,688,849.3,592292.95,294,"",326,397.3,276520.18,"",162,1255.66,36416.3,N,N,N,N
+State,21,Kentucky,Ozempic,Semaglutide,283,1280,1653.4,1154961.79,579,"",664,910.3,637700.7,"",318,1905.41,40759.65,N,N,N,N
+State,22,Louisiana,Ozempic,Semaglutide,301,1478,1807.8,1256353.92,623,"",942,1161.3,809230.16,"",409,3369.8,63205.35,N,N,N,N
+State,23,Maine,Ozempic,Semaglutide,43,121,172.3,115767.01,56,"",75,117.5,78608.5,"",38,269.15,4871.66,N,N,N,N
+State,24,Maryland,Ozempic,Semaglutide,256,935,1468.2,1030704.02,432,"",664,1070.4,746678.03,"",316,1998.16,52962.46,N,N,N,N
+State,25,Massachusetts,Ozempic,Semaglutide,221,1161,1576.1,1090678.02,469,"",728,1043.4,719277.71,"",309,777.2,48619.77,N,N,N,N
+State,26,Michigan,Ozempic,Semaglutide,244,739,997.4,692964.07,336,"",462,635.7,446745.31,"",220,988.16,38574.31,N,N,N,N
+State,27,Minnesota,Ozempic,Semaglutide,306,1055,1392.3,941471.74,441,"",827,1104.8,748155.84,"",348,584.08,87756.52,N,N,N,N
+State,28,Mississippi,Ozempic,Semaglutide,250,1063,1299.7,921182.37,483,"",575,717.7,505955.77,"",270,2135.29,39497.02,N,N,N,N
+State,29,Missouri,Ozempic,Semaglutide,282,1016,1270.2,890893.55,446,"",526,671.4,471954.53,"",246,1120.71,50136.22,N,N,N,N
+State,30,Montana,Ozempic,Semaglutide,34,146,180.2,119747.91,60,"",101,119.8,77883.9,"",45,351.28,9664.03,N,N,N,N
+State,31,Nebraska,Ozempic,Semaglutide,86,294,367.9,258813.11,115,"",197,254.3,176501.22,"",81,357.55,22582.49,N,N,N,N
+State,32,Nevada,Ozempic,Semaglutide,78,268,392.7,267592.27,143,"",198,302.3,205572.58,"",106,934.89,18093.63,N,N,N,N
+State,33,"New Hampshire",Ozempic,Semaglutide,31,93,135.6,91832.96,44,"",69,105.8,72812.83,"",32,88.1,3544.52,N,N,N,N
+State,34,"New Jersey",Ozempic,Semaglutide,462,2044,3319.4,2273011.02,903,"",1525,2562,1758580.39,"",689,1607.48,119804.68,N,N,N,N
+State,35,"New Mexico",Ozempic,Semaglutide,53,221,330.1,212588.57,95,"",133,224.9,140096.89,"",65,238.15,11095.7,N,N,N,N
+State,36,"New York",Ozempic,Semaglutide,1098,6491,9289.8,6441425.89,2584,"",4795,7048.2,4869036.67,"",1945,6336.25,234023.35,N,N,N,N
+State,37,"North Carolina",Ozempic,Semaglutide,646,2882,3625.4,2551643.4,1256,"",1660,2151.3,1513856.73,"",749,5508.77,134189.69,N,N,N,N
+State,38,"North Dakota",Ozempic,Semaglutide,57,233,296.5,198036.34,97,"",173,218.3,150669.79,"",69,207.25,24712.77,N,N,N,N
+State,39,Ohio,Ozempic,Semaglutide,554,2121,2946.7,2007704.46,946,"",1274,1874.8,1275079.7,"",592,2076.6,108716.94,N,N,N,N
+State,40,Oklahoma,Ozempic,Semaglutide,162,744,920.7,648389.47,310,"",501,629.3,444085.45,"",218,480.6,50358.41,N,N,N,N
+State,41,Oregon,Ozempic,Semaglutide,97,319,424.3,303118.75,147,"",221,297.9,215026.07,"",106,1198.91,25435.49,N,N,N,N
+State,42,Pennsylvania,Ozempic,Semaglutide,946,5041,6538.8,4459001.04,1952,"",3443,4544,3105398.96,"",1360,5539.03,222010.83,N,N,N,N
+State,44,"Rhode Island",Ozempic,Semaglutide,26,61,73.6,48947.34,34,"",44,53.6,36698.11,#,"",255.85,3582.38,N,N,N,N
+State,45,"South Carolina",Ozempic,Semaglutide,278,949,1210.3,863294.55,445,"",635,819.4,587915.75,"",301,1339.75,43956.92,N,N,N,N
+State,46,"South Dakota",Ozempic,Semaglutide,34,160,201.2,138422.71,62,"",124,158.3,108534.68,"",47,86.25,12237.04,N,N,N,N
+State,47,Tennessee,Ozempic,Semaglutide,406,1417,1952.5,1377593.73,657,"",848,1210.9,854727.26,"",404,2242.6,76737.1,N,N,N,N
+State,48,Texas,Ozempic,Semaglutide,1040,4514,6199.9,4290668.93,2097,"",3109,4323.3,2970467.72,"",1479,8892.97,206308.58,N,N,N,N
+State,49,Utah,Ozempic,Semaglutide,26,48,73.9,52189.94,27,"",25,46.5,32339.07,#,"",702.4,2401.76,N,N,N,N
+State,50,Vermont,Ozempic,Semaglutide,35,131,192.5,129983.06,60,"",75,121.3,83238.44,"",38,147.34,1452.6,N,N,N,N
+State,51,Virginia,Ozempic,Semaglutide,282,1113,1536.7,1061849.08,478,"",728,1031.8,717374.49,"",312,1901.88,60170.11,N,N,N,N
+State,53,Washington,Ozempic,Semaglutide,141,640,830.4,592185.66,269,"",454,615.1,439424.44,"",194,1178.38,47036.83,N,N,N,N
+State,54,"West Virginia",Ozempic,Semaglutide,140,542,714.5,505617.42,236,"",345,465.9,330028.65,"",152,696.45,15091.83,N,N,N,N
+State,55,Wisconsin,Ozempic,Semaglutide,139,664,860,601657.8,258,"",408,540.7,381093.16,"",168,477.79,41438.67,N,N,N,N
+State,56,Wyoming,Ozempic,Semaglutide,16,36,45,29572.54,20,"",24,30.1,20748.8,#,"",44.5,2500.51,N,N,N,N
+State,72,"Puerto Rico",Ozempic,Semaglutide,9,25,38.1,21772.05,12,#,"","","",*,"",20.4,499.6,N,N,N,N
